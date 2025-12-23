@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Legend Legacy</title>
+<style>
+body {
+  background:#f5efe6;
+  color:#3b2f2f;
+  font-family: "Georgia", serif;
+  margin:0;
+}
+header {
+  background:#e8dccb;
+  padding:30px;
+  text-align:center;
+}
+header h1 {
+  font-size:48px;
+  letter-spacing:2px;
+}
+nav a {
+  margin:0 15px;
+  text-decoration:none;
+  color:#6b4b3e;
+  font-style:italic;
+}
+section {
+  padding:50px;
+  max-width:900px;
+  margin:auto;
+}
+h2 {
+  border-bottom:1px solid #bfa89e;
+  padding-bottom:10px;
+}
+.case {
+  background:#fff8f0;
+  padding:20px;
+  margin:20px 0;
+  border-left:5px solid #9c6b6b;
+}
+footer {
+  background:#e8dccb;
+  text-align:center;
+  padding:20px;
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Legend Legacy</h1>
+<p><em>Casos que a história tentou enterrar</em></p>
+<nav>
+<a href="#">O Legado</a>
+<a href="#">Casos</a>
+<a href="#">Soluções</a>
+<a href="#">As Irmãs</a>
+</nav>
+</header>
+
+<section>
+<h2>O Legado Swiftbrooke</h2>
+<p>No século XIX, Helena e Edmund Swiftbrooke dominavam os tribunais.
+Até que um caso matou Edmund e silenciou Helena para sempre.</p>
+</section>
+
+<section>
+<h2>Casos Arquivados</h2>
+
+<div class="case">
+<h3>O Caso Blackthorne — INACABADO</h3>
+<p>O processo que levou Edmund à morte. Arquivos incompletos. Verdade ausente.</p>
+</div>
+
+<div class="case">
+<h3>A Viúva de Vidro</h3>
+<p>Três mortes. Nenhuma prova. Um nome que desapareceu.</p>
+</div>
+
+</section>
+
+<section>
+<h2>As Irmãs</h2>
+<p><strong>Ophelia.</strong> Angeliq. Phoebe. Três mentes. Um legado.</p>
+</section>
+
+<footer>
+<p>Legend Legacy © Arquivos da Família Swiftbrooke</p>
+</footer>
+
+</body>
+</html>
